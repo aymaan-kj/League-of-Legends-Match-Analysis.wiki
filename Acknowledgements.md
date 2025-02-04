@@ -8,6 +8,7 @@ This project uses the League of Legends Match Dataset (2025) by Jacob Krasuski f
 I acknowledge the use of the following libraries, along with their documentations, to produce the code in my project notebook:
 
 - [Pandas](https://pandas.pydata.org/) – Data manipulation   
+- [Numpy](https://numpy.org/)- Numeric transformations
 - [Scikit-learn](https://scikit-learn.org/) – Machine learning preprocessing 
 - [Matplotlib](https://matplotlib.org/) – Data visualization  
 - [Seaborn](https://seaborn.pydata.org/) – Data visualization  
