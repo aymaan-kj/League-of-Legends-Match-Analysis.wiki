@@ -1,6 +1,6 @@
 ## Dataset
 
-This project uses the League of Legends Match Dataset (2025) by Jacob Krasuski from Kaggle, licensed under CC BY 4.0. The dataset is based on game data from Riot Games. For attribution and licensing details, please refer to the original dataset source and Riot Games' policies.
+This project uses the League of Legends Match Dataset (2025) by Jacob Krasuski from [Kaggle](https://www.kaggle.com/datasets/jakubkrasuski/league-of-legends-match-dataset-2025), licensed under CC BY 4.0. The dataset is based on game data from [Riot Games](https://www.riotgames.com/en). For attribution and licensing details, please refer to the original dataset source and Riot Games' policies.
 
 
 ## Libraries
